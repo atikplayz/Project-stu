@@ -1,0 +1,121 @@
+.setting-button {
+  background-color: white;
+  border: 2px solid black;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.15s;
+  box-shadow: 0 2.5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.setting-button:hover {
+  background-color: black;
+  color: white;
+}
+
+.setting-button:active {
+  opacity: 0.5;
+}
+
+.place-button-row {
+  display: flex;
+  justify-content: center;
+}
+
+.place-button {
+  background-color: rgb(252, 144, 2);
+  color: white;
+  font-weight: 600;
+  border: none;
+  font-size: 20px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-radius: 20px;
+  box-shadow: 0 2.5px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.place-button:hover {
+  opacity: 0.8;
+}
+
+.place-button:active {
+  opacity: 0.5;
+}
+
+.add-minus-row {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.minus {
+  margin-left: 10px;
+  background-color: white;
+  color: black;
+  font-weight: 600;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.minus:hover {
+  opacity: 0.8;
+}
+
+.minus:active {
+  opacity: 0.5;
+}
+
+.plus {
+  margin-right: 10px;
+  background-color: white;
+  color: black;
+  font-weight: 600;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.plus:hover {
+  opacity: 0.8;
+}
+
+.plus:active {
+  opacity: 0.5;
+}
+
+.menu-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.menu-btn {
+  background-color: white;
+  border: 2px solid black;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.15s;
+  box-shadow: 0 2.5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+.menu-btn:active {
+  opacity: 0.5;
+}
